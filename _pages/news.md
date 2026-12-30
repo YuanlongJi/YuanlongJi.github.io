@@ -7,6 +7,7 @@ author_profile: true
 
 
 
+- **January 2027:** I will join [Prof. Jiaen Wu’s research group](https://jiaenwu.github.io/publications/) at Nanyang Technological University, Singapore, as a visiting scholar to study human–robot interaction in lower-limb exoskeletons.
 - **October 2026: Received an Honorary Award in the Student Incentive Program at the 4th Autonomous Robot Technology Symposium (ARTS 2026).**
 - **October 2026:** Gave an invited talk, “From the Laboratory to Everyday Life: Reconfigurable Design and Human–Robot Collaborative Sensing for Lower-Limb Exoskeletons,” at the Young BME Science and Technology Forum Series, organized by the Chinese Society of Biomedical Engineering and hosted by its Flexible Bioelectronics and Wearable Medicine Branch. [Media coverage](https://mp.weixin.qq.com/s/M6TYGhtGW_o3FDPqdy58Mw)
 - **October 2026:** Received the 2026 National Scholarship for Doctoral Students at Beihang University.
