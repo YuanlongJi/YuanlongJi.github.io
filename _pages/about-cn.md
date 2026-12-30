@@ -12,8 +12,8 @@ author_profile: true
 
 <div class="education-list">
 <div class="education-entry"><span class="education-date">2027.01—2027.02</span><strong>南洋理工大学（新加坡）</strong><span>机械与航空航天工程学院 · 访问学者</span></div>
-<div class="education-entry"><span class="education-date">2022.09—至今</span><strong>北京航空航天大学</strong><span>生物医学工程 · 博士研究生（硕博连读）</span></div>
-<div class="education-entry"><span class="education-date">2018.09—2022.07</span><strong>北京工业大学</strong><span>机械工程 · 本科（卓越工程师班）</span></div>
+<div class="education-entry"><span class="education-date">2022.09—至今</span><strong>北京航空航天大学（中国）</strong><span>生物医学工程 · 博士研究生（硕博连读）</span></div>
+<div class="education-entry"><span class="education-date">2018.09—2022.07</span><strong>北京工业大学（中国）</strong><span>机械工程 · 本科（卓越工程师班）</span></div>
 </div>
 
 ## 研究方向
