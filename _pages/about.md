@@ -11,7 +11,7 @@ I am Yuanlong Ji, a PhD student in Biomedical Engineering at Beihang University,
 ## Education
 
 <div class="education-list">
-<div class="education-entry"><span class="education-date">Jan 2027</span><strong>Nanyang Technological University, Singapore</strong><span>Incoming Visiting Scholar</span></div>
+<div class="education-entry"><span class="education-date">Jan 2027</span><strong>Nanyang Technological University, Singapore</strong><span>Visiting Scholar</span></div>
 <div class="education-entry"><span class="education-date">Sep 2022–Present</span><strong>Beihang University</strong><span>Biomedical Engineering · PhD (integrated MSc–PhD)</span></div>
 <div class="education-entry"><span class="education-date">Sep 2018–Jul 2022</span><strong>Beijing University of Technology</strong><span>Mechanical Engineering · Bachelor’s (Excellent Engineer Program)</span></div>
 </div>
